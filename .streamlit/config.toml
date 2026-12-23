@@ -1,0 +1,27 @@
+[server]
+# Megabytes. Uploads are held in memory while they arrive, so keep this modest on a small host.
+maxUploadSize = 100
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Visitors get a plain message; the full error goes to the server log.
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[runner]
+magicEnabled = false
+
+[theme]
+base = "dark"
+# Pure neutral greys: a tinted interface would bias how colours in a picture look.
+primaryColor = "#4f9be0"
+backgroundColor = "#1e1e1e"
+secondaryBackgroundColor = "#2a2a2a"
+textColor = "#ededed"
+borderColor = "#444444"
+font = "'Archivo':https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap"
+baseRadius = "6px"
+buttonRadius = "6px"

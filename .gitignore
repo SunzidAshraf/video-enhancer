@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets and editors
+.streamlit/secrets.toml
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Videos: never commit footage or renders
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+*.webm
+.render-*/

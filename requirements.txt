@@ -1,0 +1,9 @@
+# Runtime dependencies for the app and the CLI.
+# Headless OpenCV: servers have no display, and it avoids the libGL dependency.
+numpy>=1.26,<3
+scipy>=1.11,<2
+opencv-python-headless>=4.9,<6
+imageio-ffmpeg>=0.5,<1
+pillow>=10.1,<13
+streamlit>=1.68,<2
+plotly>=6,<8
