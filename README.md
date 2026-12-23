@@ -2,6 +2,9 @@
 
 [![CI](https://github.com/SunzidAshraf/video-enhancer/actions/workflows/ci.yml/badge.svg)](https://github.com/SunzidAshraf/video-enhancer/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Live app](https://img.shields.io/badge/live_app-try_it_now-brightgreen.svg)](https://sunzid-video-enhancer.streamlit.app/)
+
+**[Try the live app](https://sunzid-video-enhancer.streamlit.app/)**: add a photo or a short video, or pick a sample. No sign-up and nothing to install. If the app is asleep, wake it with the button on the page. Webcam mode runs on your own computer; see [Live mode](#run-it-yourself).
 
 **Fix dark, noisy or flickering video live from a webcam, or add a photo or video file and download the result.** The app measures what is wrong and picks the settings itself. It uses classical image processing only: no neural network and no GPU.
 
@@ -287,7 +290,7 @@ ruff check . && mypy && pytest --cov
 
 ## Deploying
 
-**Streamlit Community Cloud**
+**Streamlit Community Cloud** (this is how the [live app](https://sunzid-video-enhancer.streamlit.app/) is hosted)
 
 1. Push this folder to a public GitHub repository.
 2. On [share.streamlit.io](https://share.streamlit.io), choose **Create app** and pick the repository.
