@@ -246,7 +246,7 @@ Live mode swaps three steps for quicker ones: a 3x3 median instead of the two-pa
 
 ## What changed from the first version
 
-This began as a Digital Image Processing course project (CSE438, East West University, Spring 2026) by Sunzid Ashraf Mahi, Md. Imran Hossain and Md Moon Rahman Nayem. That prototype had two scripts that had drifted apart. I then rebuilt it around one tested package.
+This is an individual project by Sunzid Ashraf Mahi. It started from a prototype for a Digital Image Processing course (CSE438, East West University, Spring 2026), which had two scripts that had drifted apart. I rebuilt it around one tested package.
 
 | Problem in the prototype | Fix |
 | --- | --- |
