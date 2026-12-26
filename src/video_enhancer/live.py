@@ -39,7 +39,7 @@ def live_config(preset: str) -> EnhancerConfig:
     """A preset with its noise filter swapped for a quicker one.
 
     The two-pass adaptive median is the best filter for specks but far too slow here. On
-    compressed video a 3x3 median comes close to it (see the denoiser table in the README).
+    compressed video a 3x3 median comes close to it (see the denoiser table in docs/DETAILS.md).
     Halving the area of the bilateral filter halves its cost.
     """
     config = PRESETS[preset]

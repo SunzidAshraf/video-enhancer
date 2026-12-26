@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Reproduce every number in the README.
+"""Reproduce every number in docs/DETAILS.md.
 
-    python scripts/run_benchmarks.py            # full run, updates docs/ and README
+    python scripts/run_benchmarks.py            # full run, updates docs/
     python scripts/run_benchmarks.py --quick    # smoke test, prints only
 
 Recovery is measured against a *clean reference*: clean clips are damaged in a
@@ -302,9 +302,9 @@ def main() -> int:
         docs.mkdir(exist_ok=True)
         (docs / "benchmarks.json").write_text(json.dumps(results, indent=2), encoding="utf-8")
         figure(docs / "before_after.jpg")
-        if (ROOT / "README.md").exists():
-            inject(ROOT / "README.md", blocks)
-        print("\nWrote docs/benchmarks.json, docs/before_after.jpg and the README tables.")
+        if (docs / "DETAILS.md").exists():
+            inject(docs / "DETAILS.md", blocks)
+        print("\nWrote docs/benchmarks.json, docs/before_after.jpg and the tables in docs/DETAILS.md.")
     return 0
 
 
